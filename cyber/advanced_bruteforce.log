@@ -1,0 +1,5 @@
+2026-02-23 14:27:10,738 - {"alert": "CREDENTIAL_STUFFING_DETECTED", "ip": "185.220.101.1", "total_attempts": 1, "unique_users_targeted": 1, "unique_ips_on_user": 1, "success_ratio": 0.0, "timestamp": 1771836126.6233733}
+2026-02-23 14:40:03,530 - {"alert": "VPN_OR_PROXY_DETECTED", "ip": "185.220.101.1", "username": "admin", "score": 60, "timestamp": 1771836126.6233733}
+2026-02-23 14:59:59,570 - {"alert": "AI_ANOMALY_DETECTED", "event": {"type": "login", "ip": "185.220.101.1", "username": "admin", "password": "Password123", "success": false, "timestamp": 1771836126.6233733, "failed_logins": 25, "requests_per_minute": 300, "data_transfer_kb": 1500}, "anomaly_score": -0.18280173377719544, "timestamp": 1771838673.0897312}
+2026-02-23 15:25:26,255 - {'alert': 'SQL_INJECTION_DETECTED', 'endpoint': '/login', 'input': "' OR 1=1 --", 'risk_score': 2}
+2026-02-23 15:55:28,446 - {'alert': 'CSRF_ATTACK_DETECTED', 'endpoint': '/login', 'risk_factors': ['Missing CSRF token', 'Origin mismatch', 'Suspicious referer']}
